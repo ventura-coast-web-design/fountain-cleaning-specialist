@@ -1,7 +1,7 @@
 {
-  "name": "eleventy-scss-template",
+  "name": "fountain-specialist-care-repair",
   "version": "1.0.0",
-  "description": "A simple Eleventy and SCSS template for static websites",
+  "description": "Single-page website for Fountain Specialist Care & Repair",
   "main": "index.js",
   "scripts": {
     "build": "npm run scss:build && eleventy",

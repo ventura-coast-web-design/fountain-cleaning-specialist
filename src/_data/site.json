@@ -1,0 +1,27 @@
+{
+  "name": "Fountain Specialist Care & Repair",
+  "shortName": "Fountain Specialist",
+  "tagline": "Full-service fountain cleaning, repair & custom design",
+  "description": "Professional fountain cleaning, maintenance, restoration, and custom installations in Simi Valley, Ventura County, Los Angeles County, and surrounding areas. Trusted for over a decade.",
+  "phone": "805-210-4709",
+  "phoneTel": "+18052104709",
+  "email": "",
+  "location": "Simi Valley, California",
+  "instagram": "https://www.instagram.com/fountainspecialistcarerepair/",
+  "instagramHandle": "fountainspecialistcarerepair",
+  "yelp": "https://www.yelp.com/biz/fountain-specialist-service-simi-valley-4",
+  "url": "https://www.socalfountaincleaner.com",
+  "hours": {
+    "weekdays": "Mon – Fri: 8:00 am – 5:00 pm",
+    "saturday": "Sat: 8:00 am – 1:00 pm",
+    "sunday": "Sun: Closed"
+  },
+  "serviceAreas": [
+    "Simi Valley", "Camarillo", "Moorpark", "Ventura", "Thousand Oaks",
+    "Westlake Village", "Agoura Hills", "Calabasas", "Woodland Hills",
+    "Encino", "Sherman Oaks", "Porter Ranch", "Northridge", "North Hills",
+    "Granada Hills", "Chatsworth", "Santa Barbara", "Montecito",
+    "Oxnard", "Newbury Park", "Fillmore", "Santa Paula", "Somis",
+    "Hidden Hills", "Beverly Hills", "Glendale", "Pasadena", "Studio City"
+  ]
+}

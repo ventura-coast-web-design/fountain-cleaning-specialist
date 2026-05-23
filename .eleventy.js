@@ -1,12 +1,12 @@
-const sass = require("sass");
+module.exports = function (eleventyConfig) {
+  eleventyConfig.addGlobalData("buildYear", () => new Date().getFullYear());
 
-module.exports = function(eleventyConfig) {
-  // Copy static assets
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/favicon.ico");
   eleventyConfig.addPassthroughCopy("src/css");
+  eleventyConfig.addPassthroughCopy("src/robots.txt");
+  eleventyConfig.addPassthroughCopy("src/sitemap.xml");
 
-  // Watch for CSS changes
   eleventyConfig.addWatchTarget("./src/css/main.css");
 
   return {
@@ -14,10 +14,10 @@ module.exports = function(eleventyConfig) {
       input: "src",
       output: "_site",
       includes: "_includes",
-      layouts: "_layouts"
+      layouts: "_layouts",
     },
     templateFormats: ["html", "md", "njk"],
     htmlTemplateEngine: "njk",
-    markdownTemplateEngine: "njk"
+    markdownTemplateEngine: "njk",
   };
-}; 
+};

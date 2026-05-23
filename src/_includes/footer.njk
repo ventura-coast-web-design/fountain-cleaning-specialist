@@ -1,5 +1,39 @@
 <footer class="site-footer">
     <div class="footer__container">
-        <p>&copy; {{ page.date.getFullYear() if page.date else '2024' }} Your Site. All rights reserved.</p>
+        <div class="footer__grid">
+            <div class="footer__brand">
+                <p class="footer__name">{{ site.name }}</p>
+                <p class="footer__tagline">{{ site.tagline }}</p>
+                <p class="footer__location">{{ site.location }}</p>
+            </div>
+            <div class="footer__hours">
+                <h2 class="footer__heading">Hours of Operation</h2>
+                <ul class="footer__hours-list">
+                    <li>{{ site.hours.weekdays }}</li>
+                    <li>{{ site.hours.saturday }}</li>
+                    <li>{{ site.hours.sunday }}</li>
+                </ul>
+            </div>
+            <div class="footer__connect">
+                <h2 class="footer__heading">Connect</h2>
+                <ul class="footer__links">
+                    <li><a href="tel:{{ site.phoneTel }}">{{ site.phone }}</a></li>
+                    <li>
+                        <a href="{{ site.instagram }}" target="_blank" rel="noopener noreferrer">
+                            Instagram @{{ site.instagramHandle }}
+                        </a>
+                    </li>
+                    <li>
+                        <a href="{{ site.yelp }}" target="_blank" rel="noopener noreferrer">
+                            Yelp Reviews
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer__copy">
+            &copy; {{ buildYear }} {{ site.name }}. All rights reserved.
+            <a href="#top" class="footer__back">Back to top</a>
+        </p>
     </div>
-</footer> 
+</footer>

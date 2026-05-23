@@ -1,1 +1,84 @@
 @use "variables";
+@use "mixins";
+
+.site-footer {
+  background: variables.$secondary-color;
+  color: rgba(255, 255, 255, 0.9);
+  padding: 3rem 0 2rem;
+  margin-top: 0;
+}
+
+.footer__container {
+  @include mixins.container;
+}
+
+.footer__grid {
+  display: grid;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+
+  @include mixins.responsive(variables.$breakpoint-md) {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+  }
+}
+
+.footer__name {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.footer__tagline,
+.footer__location {
+  font-size: 0.9375rem;
+  opacity: 0.85;
+  margin-bottom: 0.35rem;
+}
+
+.footer__heading {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: variables.$accent-color;
+  margin-bottom: 0.75rem;
+}
+
+.footer__hours-list,
+.footer__links {
+  list-style: none;
+  font-size: 0.9375rem;
+
+  li {
+    margin-bottom: 0.35rem;
+  }
+
+  a {
+    color: rgba(255, 255, 255, 0.9);
+
+    &:hover {
+      color: variables.$accent-color;
+    }
+  }
+}
+
+.footer__copy {
+  text-align: center;
+  font-size: 0.875rem;
+  opacity: 0.75;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin: 0;
+}
+
+.footer__back {
+  display: inline-block;
+  margin-left: 1rem;
+  color: variables.$accent-color;
+
+  &:hover {
+    color: #fff;
+  }
+}

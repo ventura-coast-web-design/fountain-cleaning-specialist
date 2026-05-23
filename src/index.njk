@@ -1,9 +1,277 @@
 ---
 layout: base.njk
-title: "Eleventy SCSS Template"
-description: "A simple, modern static website template built with Eleventy and SCSS"
+title: "Fountain Specialist Care & Repair | Cleaning, Maintenance & Installation"
+description: "Full-service fountain cleaning, repair, restoration, and custom design in Simi Valley, Ventura County, and Los Angeles County. Monthly maintenance, smart home integration, and HOA service. Call 805-210-4709."
+permalink: /
 ---
 
-<div class="index">
-  INDEX
-</div>
+<section class="hero" aria-labelledby="hero-heading">
+    <div class="hero__media">
+        <img
+            src="/assets/images/hero-image.jpg"
+            alt="Beautiful residential fountain cleaned and maintained by Fountain Specialist"
+            width="1920"
+            height="1080"
+            fetchpriority="high"
+        >
+        <div class="hero__overlay" aria-hidden="true"></div>
+    </div>
+    <div class="hero__content container">
+        <p class="hero__eyebrow">Simi Valley, CA · Serving Ventura & Los Angeles Counties</p>
+        <h1 id="hero-heading" class="hero__title">Trust Your Fountain to Us</h1>
+        <p class="hero__lead">
+            Full-service fountain cleaning, repair, restoration, and custom design for homes,
+            businesses, and HOAs throughout Southern California.
+        </p>
+        <div class="hero__actions">
+            <a href="tel:{{ site.phoneTel }}" class="btn btn--primary">Call {{ site.phone }}</a>
+            <a href="#contact" class="btn btn--outline">Schedule a Consultation</a>
+        </div>
+    </div>
+</section>
+
+<section class="trust-bar" aria-label="Business highlights">
+    <div class="container trust-bar__inner">
+        <div class="trust-bar__item">
+            <strong>10+ Years</strong>
+            <span>Specialized experience</span>
+        </div>
+        <div class="trust-bar__item">
+            <strong>Residential &amp; Commercial</strong>
+            <span>HOAs welcome</span>
+        </div>
+        <div class="trust-bar__item">
+            <strong>Honest &amp; Professional</strong>
+            <span>Quality you can count on</span>
+        </div>
+    </div>
+</section>
+
+<section id="services" class="section services" aria-labelledby="services-heading">
+    <div class="container">
+        <header class="section__header">
+            <h2 id="services-heading" class="section__title">Our Services</h2>
+            <p class="section__intro">
+                From monthly maintenance to full restorations and elegant new installations—we keep
+                your fountain clean, running perfectly, and ready to impress every visitor.
+            </p>
+        </header>
+        <div class="services__grid">
+            <article class="service-card" data-reveal>
+                <div class="service-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M24 4C16 14 8 18 8 28a16 16 0 0032 0c0-10-8-14-16-24z" stroke="currentColor" stroke-width="2"/></svg>
+                </div>
+                <h3 class="service-card__title">Detailed Cleaning &amp; Maintenance</h3>
+                <p class="service-card__badge">Professional · Monthly</p>
+                <p>
+                    Keep your fountain in good working order with regular monthly maintenance. We
+                    deep-clean your fountain and pump, remove debris, and ensure everything runs
+                    perfectly—once or on a recurring schedule.
+                </p>
+            </article>
+            <article class="service-card" data-reveal>
+                <div class="service-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2"/><path d="M24 16v16M16 24h16" stroke="currentColor" stroke-width="2"/></svg>
+                </div>
+                <h3 class="service-card__title">Restoration &amp; Replacement Parts</h3>
+                <p class="service-card__badge">Full Service · Restoration</p>
+                <p>
+                    We replace the parts needed to restore your fountain to proper working order—
+                    underwater and waterfall pumps, lighting, timers, and more.
+                </p>
+            </article>
+            <article class="service-card" data-reveal>
+                <div class="service-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="20" width="32" height="20" rx="2" stroke="currentColor" stroke-width="2"/><path d="M16 20V12h16v8" stroke="currentColor" stroke-width="2"/></svg>
+                </div>
+                <h3 class="service-card__title">Custom Design &amp; Installation</h3>
+                <p class="service-card__badge">Elegant · Landscaping · Install</p>
+                <p>
+                    Plan a new fountain or custom installation for your yard or driveway. Relax to
+                    the sound of running water while we handle cleaning and maintenance for you.
+                </p>
+            </article>
+            <article class="service-card" data-reveal>
+                <div class="service-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 32h24M18 24l6-12 6 12M14 38h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </div>
+                <h3 class="service-card__title">Lighting &amp; Smart Home</h3>
+                <p class="service-card__badge">Honest · Dependable · Quality</p>
+                <p>
+                    Low-voltage and accent lighting to showcase your design. Connect to Alexa, Google
+                    Home, or Siri—or set mechanical timers to save electricity and reduce pump wear.
+                </p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="banner-cta" aria-label="Call to action">
+    <img
+        src="/assets/images/banner-image.jpg"
+        alt=""
+        class="banner-cta__image"
+        loading="lazy"
+        role="presentation"
+    >
+    <div class="banner-cta__content container">
+        <h2 class="banner-cta__title">Affordable, Dependable Fountain Care</h2>
+        <p>No job is too big or small. Residential, commercial, and HOA fountain cleaning.</p>
+        <a href="tel:{{ site.phoneTel }}" class="btn btn--light">Call {{ site.phone }}</a>
+    </div>
+</section>
+
+<section id="about" class="section about" aria-labelledby="about-heading">
+    <div class="container about__grid">
+        <div class="about__media" data-reveal>
+            <img
+                src="/assets/images/alejandro.png"
+                alt="Fountain Specialist team member providing professional fountain service"
+                width="600"
+                height="700"
+                loading="lazy"
+            >
+        </div>
+        <div class="about__content" data-reveal>
+            <h2 id="about-heading" class="section__title">About Fountain Specialist</h2>
+            <p>
+                We are a <strong>full-service fountain cleaning, repair, and custom design</strong>
+                company based in Simi Valley, California. For over a decade we have specialized in
+                fountain cleaning, restoring, and installations for homes and businesses throughout
+                Ventura County, Los Angeles County, and surrounding areas.
+            </p>
+            <p>
+                Fountain cleaning and regular monthly maintenance keep your fountain healthy and
+                impressive for every visitor. We make sure your fountain and pump are clean, free of
+                debris, and running perfectly—whether you need us once or every month.
+            </p>
+            <p>
+                I value every client and their vision for their home. Current and past clients agree
+                I am honest, friendly, and extremely professional, with great pride in every job—large
+                or small. I am committed to making your home look spectacular.
+            </p>
+            <ul class="about__qualities">
+                <li>Honest &amp; friendly service</li>
+                <li>Extremely professional workmanship</li>
+                <li>Affordable &amp; dependable pricing</li>
+                <li>One-time or recurring monthly plans</li>
+            </ul>
+            <div class="about__links">
+                <a href="{{ site.yelp }}" class="btn btn--outline" target="_blank" rel="noopener noreferrer">
+                    Read Yelp Reviews
+                </a>
+                <a href="{{ site.instagram }}" class="btn btn--outline" target="_blank" rel="noopener noreferrer">
+                    View Instagram Projects
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="areas" class="section areas" aria-labelledby="areas-heading">
+    <div class="container">
+        <header class="section__header">
+            <h2 id="areas-heading" class="section__title">Service Areas</h2>
+            <p class="section__intro">
+                Fountain cleaning services provided throughout Ventura County, Los Angeles County,
+                Santa Barbara/Montecito, and surrounding communities.
+            </p>
+        </header>
+        <ul class="areas__list" data-reveal>
+            {% for area in site.serviceAreas %}
+            <li class="areas__item">{{ area }}</li>
+            {% endfor %}
+        </ul>
+        <p class="areas__note">
+            Including Simi Valley, Ventura, Oxnard, Camarillo, Thousand Oaks, Westlake Village,
+            Calabasas, Beverly Hills, Pasadena, Encino, Sherman Oaks, Porter Ranch, Santa Barbara,
+            Montecito, and more.
+        </p>
+    </div>
+</section>
+
+<section id="gallery" class="section gallery" aria-labelledby="gallery-heading">
+    <div class="container">
+        <header class="section__header">
+            <h2 id="gallery-heading" class="section__title">Recent Projects on Instagram</h2>
+            <p class="section__intro">
+                See our recently finished fountain cleaning, restoration, and installation work.
+                Follow
+                <a href="{{ site.instagram }}" target="_blank" rel="noopener noreferrer">@{{ site.instagramHandle }}</a>
+                for the latest updates.
+            </p>
+        </header>
+        <div class="gallery__embed" data-reveal>
+            <iframe
+                title="Instagram posts from @{{ site.instagramHandle }}"
+                src="https://www.instagram.com/{{ site.instagramHandle }}/embed"
+                class="gallery__iframe"
+                loading="lazy"
+                allowtransparency="true"
+                allowfullscreen
+            ></iframe>
+        </div>
+        <p class="gallery__fallback">
+            <a href="{{ site.instagram }}" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
+                View All Posts on Instagram
+            </a>
+        </p>
+    </div>
+</section>
+
+<section id="contact" class="section contact" aria-labelledby="contact-heading">
+    <div class="container contact__grid">
+        <div class="contact__info" data-reveal>
+            <h2 id="contact-heading" class="section__title">Contact Us Today</h2>
+            <p>
+                Schedule a fountain cleaning &amp; maintenance appointment or consultation. Trust your
+                fountain to us!
+            </p>
+            <ul class="contact__details">
+                <li>
+                    <span class="contact__label">Phone</span>
+                    <a href="tel:{{ site.phoneTel }}" class="contact__phone">{{ site.phone }}</a>
+                </li>
+                <li>
+                    <span class="contact__label">Hours</span>
+                    {{ site.hours.weekdays }}<br>
+                    {{ site.hours.saturday }}<br>
+                    {{ site.hours.sunday }}
+                </li>
+                <li>
+                    <span class="contact__label">Location</span>
+                    {{ site.location }}
+                </li>
+            </ul>
+            <div class="contact__social">
+                <a href="{{ site.instagram }}" class="contact__social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    Instagram
+                </a>
+                <a href="{{ site.yelp }}" class="contact__social-link" target="_blank" rel="noopener noreferrer" aria-label="Yelp">
+                    Yelp
+                </a>
+            </div>
+        </div>
+        <form class="contact__form" data-reveal novalidate>
+            <p class="contact__form-note">
+                Send a message and we will get back to you as soon as possible. You can also call us directly.
+            </p>
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Your name" required autocomplete="name">
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" placeholder="Your phone number" required autocomplete="tel">
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" placeholder="Tell us about your fountain and how we can help" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">Send Message</button>
+            <p class="contact__form-alt">
+                Prefer to talk? <a href="tel:{{ site.phoneTel }}">Call {{ site.phone }}</a>
+            </p>
+        </form>
+    </div>
+</section>
